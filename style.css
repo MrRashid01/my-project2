@@ -1,0 +1,43 @@
+body {
+  background: #f5f5f5;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.balance {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: block;
+  width: 200px;
+  margin: 0.5rem auto;
+  padding: 0.75rem;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.deposit {
+  background-color: #28a745;
+}
+
+.withdraw {
+  background-color: #dc3545;
+}
